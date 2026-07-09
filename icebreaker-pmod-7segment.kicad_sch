@@ -6,7 +6,8 @@
 	(paper "A5")
 	(title_block
 		(title "iCEBreaker PMOD for TT - 7 Segment display")
-		(rev "V1.2a")
+		(date "2026-07-09")
+		(rev "2.0")
 		(company "Psychogenic Technologies")
 		(comment 1 "(C) 2026 Pat Deegan")
 		(comment 3 "License: CC-BY-SA V4.0")
@@ -2768,7 +2769,7 @@
 	)
 	(image
 		(at 163.83 30.48)
-		(scale 0.618729)
+		(scale 0.557714)
 		(uuid "97847f1a-60b0-431d-a5c4-09bf1e31a758")
 		(data "iVBORw0KGgoAAAANSUhEUgAABYEAAAKmCAYAAAAbwVG1AAAABHNCSVQICAgIfAhkiAAAABl0RVh0"
 			"U29mdHdhcmUAZ25vbWUtc2NyZWVuc2hvdO8Dvz4AAAApdEVYdENyZWF0aW9uIFRpbWUAVGh1IDA5"
